@@ -9,7 +9,7 @@
 
 
 ## Technisch
-* [ ] Checkliste für Entwicklungsstart erstellen
+* [x] Checkliste für Entwicklungsstart erstellen
 
 
 
