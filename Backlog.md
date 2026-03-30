@@ -9,12 +9,14 @@
 * Icon für Spiel erstellen
 * Spielgrafiken skalieren
 * Kollision mit Welt/Gegenständen hinzufügen
+* ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
 
 
 
 # Gleich
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
+* T-Rex verfolgt Brontosaurus wenn Spieler auf ihm reitet
  
 
 
