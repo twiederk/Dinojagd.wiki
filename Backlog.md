@@ -2,6 +2,7 @@
 
 
 # Jetzt
+* Icon für Spiel erstellen
 * Spielgrafiken skalieren
 * ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
 
