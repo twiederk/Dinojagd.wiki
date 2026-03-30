@@ -7,6 +7,7 @@
 
 
 # Gleich
+* Titelmenü erstellen mit Titelbild
 * Spielgrafiken skalieren
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
@@ -17,7 +18,6 @@
 
 # Später
 * Spieler auf Quad und Brontosaurus anzeigen
-* Titelmenü erstellen mit Titelbild
 * Spielgrafiken animieren
 * Tests einführen
 * Quellcode verbessern
