@@ -3,6 +3,8 @@
 
 
 # Jetzt
+* Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
+* Kamera im Spielbereich halten
 
 
 
