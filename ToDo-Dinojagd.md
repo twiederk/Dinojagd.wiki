@@ -1,7 +1,7 @@
 # Anforderung
 
 ## Business
-* [ ] Spieler schrumpfen
+* [x] Spieler schrumpfen
 * [ ] Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
 * [ ] Kamera im Spielbereich halten
 * [ ] Version anzeigen
