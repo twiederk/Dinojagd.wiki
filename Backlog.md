@@ -5,6 +5,7 @@
 * Icon für Spiel erstellen
 * Spielgrafiken skalieren
 * ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
+* Fehler: Kamera Limits stimmen für Bronto nicht
 
 
 
