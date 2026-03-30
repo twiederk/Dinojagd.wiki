@@ -5,6 +5,7 @@
 # Jetzt
 * Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
 * Kamera im Spielbereich halten
+* Version anzeigen
 
 
 
@@ -12,6 +13,7 @@
 * Icon für Spiel erstellen
 * Spielgrafiken skalieren
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
+
  
 
 
