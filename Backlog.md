@@ -1,13 +1,9 @@
 # Neu
 
 
-
 # Jetzt
-* Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
-* Kamera im Spielbereich halten
-* Version anzeigen
 * Icon für Spiel erstellen
-* Spielgrafiken skalieren (Spieler schrumpfen)
+* Spielgrafiken skalieren
 * Kollision mit Welt/Gegenständen hinzufügen
 * ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
 
