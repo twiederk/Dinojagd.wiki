@@ -3,9 +3,9 @@
 ## Business
 * [x] Spielergrafik verbessern (Loch im Kopf entfernen)
 * [x] Gewehrkugeln sichtbar machen
-* [ ] Checkliste für Release erstellen
-* [ ] Checkliste für Entwicklungsstart erstellen
+* [x] Checkliste für Release erstellen
 * [ ] Release erstellen
+* [ ] Checkliste für Entwicklungsstart erstellen
 
 
 ## Technisch
