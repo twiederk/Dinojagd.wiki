@@ -5,7 +5,7 @@
 * [x] Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
 * [x] Kamera im Spielbereich halten
 * [x] Kollision mit Welt/Gegenständen hinzufügen
-* [ ] Version anzeigen
+* [x] Version anzeigen
 
 
 
