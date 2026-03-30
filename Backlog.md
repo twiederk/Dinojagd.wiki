@@ -4,7 +4,6 @@
 # Jetzt
 * Icon für Spiel erstellen
 * Spielgrafiken skalieren
-* Kollision mit Welt/Gegenständen hinzufügen
 * ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
 
 
