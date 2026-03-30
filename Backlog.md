@@ -7,7 +7,7 @@
 * Kamera im Spielbereich halten
 * Version anzeigen
 * Icon für Spiel erstellen
-* Spielgrafiken skalieren
+* Spielgrafiken skalieren (Spieler schrumpfen)
 * Kollision mit Welt/Gegenständen hinzufügen
 * ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
 
