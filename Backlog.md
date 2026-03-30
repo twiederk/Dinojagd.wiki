@@ -14,6 +14,7 @@
 * Spielgrafiken skalieren
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
+* Kollision mit Welt/Gegenständen hinzufügen
  
 
 
