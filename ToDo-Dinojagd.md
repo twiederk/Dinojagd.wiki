@@ -2,9 +2,9 @@
 
 ## Business
 * [x] Spieler schrumpfen
-* [ ] Kollision mit Welt/Gegenständen hinzufügen
-* [ ] Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
-* [ ] Kamera im Spielbereich halten
+* [x] Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
+* [x] Kamera im Spielbereich halten
+* [x] Kollision mit Welt/Gegenständen hinzufügen
 * [ ] Version anzeigen
 
 
