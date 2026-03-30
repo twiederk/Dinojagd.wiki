@@ -1,10 +1,15 @@
 # Anforderung
 
 ## Business
-* [ ] Checkliste für Entwicklungsstart erstellen
+* [ ] Spieler schrumpfen
+* [ ] Fullscreen unterstützen (ganzen Bildschirm ausfüllen)
+* [ ] Kamera im Spielbereich halten
+* [ ] Version anzeigen
+
 
 
 ## Technisch
+* [ ] Checkliste für Entwicklungsstart erstellen
 
 
 
