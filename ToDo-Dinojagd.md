@@ -1,9 +1,9 @@
 # Anforderung
 
 ## Business
-* Icon für Spiel erstellen
-* ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
-* Fehler: Kamera Limits stimmen für Bronto nicht
+* [x] Icon für Spiel erstellen
+* [ ] ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
+* [ ] Fehler: Kamera Limits stimmen für Bronto nicht
 
 
 
