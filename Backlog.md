@@ -1,15 +1,13 @@
 # Neu
 
 
+
 # Jetzt
-* Icon für Spiel erstellen
-* Spielgrafiken skalieren
-* ständig Schanden verursachen, wenn sich die Monster im Nahkampf bekämpfen
-* Fehler: Kamera Limits stimmen für Bronto nicht
 
 
 
 # Gleich
+* Spielgrafiken skalieren
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
 * T-Rex verfolgt Brontosaurus wenn Spieler auf ihm reitet
