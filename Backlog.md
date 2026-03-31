@@ -11,6 +11,7 @@
 * Überflüssige Kommentare entfernen
 * Methoden-Dokumentation entfernen
 * ItemSpawner entfernen
+* Constants script entfernen
 * Titelmenü erstellen mit Titelbild
 * Mit ESC zurück zum Titelmenü
 * Spielgrafiken skalieren
