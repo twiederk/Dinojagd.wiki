@@ -7,6 +7,10 @@
 
 
 # Gleich
+* Jeder Klasse einen class_name geben
+* Überflüssige Kommentare entfernen
+* Methoden-Dokumentation entfernen
+* ItemSpawner entfernen
 * Titelmenü erstellen mit Titelbild
 * Mit ESC zurück zum Titelmenü
 * Spielgrafiken skalieren
