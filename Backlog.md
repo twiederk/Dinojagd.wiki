@@ -10,7 +10,7 @@
 * Spielgrafiken skalieren
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
-
+* Debug Anweisungen entfernen
 
 
 # Gleich
