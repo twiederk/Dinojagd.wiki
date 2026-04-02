@@ -18,17 +18,13 @@
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
 * T-Rex verfolgt Brontosaurus wenn Spieler auf ihm reitet
-* Spiellogik
-  * Fleischfresse greifen kleine Vegetarier an. Der Spieler ist ein kleiner Vegetarier.
-  * Vegetarier greifen nicht an.
-  * Vegetarier greifen an, wenn sie vom Spieler gesteuert werden.
-  * Vegetarier greifen an, wenn sie ihre Kinder verteidigen
-  * Fleischfresser fliehen, wenn sie von großen Vegetariern angegriffen werden.
  
 
 
 
 # Später
+* Neue Monster hinzufügen
+* Der Spieler kann Höhlen betreten und kommt dann an einer anderen Stelle wieder heraus.
 * Spieler kann eine Zeit lang rennen
 * Spieler auf Quad und Brontosaurus anzeigen
 * Spielgrafiken animieren
@@ -36,3 +32,9 @@
 * Quellcode verbessern
 * Auswahl von verschiedenen Spielfiguren
   * Fuchs/Hamster kopieren
+* Spiellogik
+  * Fleischfresse greifen kleine Vegetarier an. Der Spieler ist ein kleiner Vegetarier.
+  * Vegetarier greifen nicht an.
+  * Vegetarier greifen an, wenn sie vom Spieler gesteuert werden.
+  * Vegetarier greifen an, wenn sie ihre Kinder verteidigen
+  * Fleischfresser fliehen, wenn sie von großen Vegetariern angegriffen werden.
