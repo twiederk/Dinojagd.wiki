@@ -3,6 +3,7 @@
 
 
 # Jetzt
+* Claud (skill) Dateien mit Programmierregeln hinzufügen
 * ItemSpawner entfernen
 * Constants script entfernen
 * Titelmenü erstellen mit Titelbild
@@ -11,6 +12,10 @@
 * Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
 * Debug Anweisungen entfernen
+* Schwarzer Rand um Spieler zeichnen
+* Weißen Rand beim T-Rex entfernen
+* CollisionShapes verbessern
+* Sprites sollen in Laufrichtung schauen
 
 
 # Gleich
