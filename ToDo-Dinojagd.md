@@ -15,7 +15,8 @@
 
 ## ToDo
 * Lore sitzt beim Richtungswechsel nicht mittig auf den Schienen
-* Die Lore soll nicht zurück fahren, sondern an der Stelle stehen bleiben
+* Property für Schienenende setzen
+
 
 
 
