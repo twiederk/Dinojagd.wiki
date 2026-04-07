@@ -3,7 +3,11 @@
 
 
 # Jetzt
-* Claud (skill) Dateien mit Programmierregeln hinzufügen
+* Jeder Klasse einen class_name geben
+* Überflüssige Kommentare entfernen
+* Methoden-Dokumentation entfernen
+* Abhängigkeit zu constants.gd entfernen
+* Alle print Anweisungen entfernen
 * ItemSpawner entfernen
 * Constants script entfernen
 * Titelmenü erstellen mit Titelbild
