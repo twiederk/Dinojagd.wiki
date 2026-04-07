@@ -16,6 +16,7 @@
 ## ToDo
 * Lore sitzt beim Richtungswechsel nicht mittig auf den Schienen
 * Property für Schienenende setzen
+* print Anweisungen entfernen
 
 
 
