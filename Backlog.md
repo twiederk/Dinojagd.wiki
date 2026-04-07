@@ -3,7 +3,6 @@
 
 
 # Jetzt
-* Fehler: Lore kann nach einmaliger Fahrt nicht erneut betreten werden
 * Jeder Klasse einen class_name geben
 * Überflüssige Kommentare entfernen
 * Methoden-Dokumentation entfernen
