@@ -1,23 +1,22 @@
 # Neu
+* Titelmenü erstellen mit Titelbild
+* Mit ESC zurück zum Titelmenü
+* Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
+* Jeder Klasse einen class_name geben
 
 
 
 # Jetzt
-* Jeder Klasse einen class_name geben
 * Überflüssige Kommentare entfernen
 * Methoden-Dokumentation entfernen
 * Abhängigkeit zu constants.gd entfernen
 * Alle print Anweisungen entfernen
 * ItemSpawner entfernen
 * Constants script entfernen
-* Titelmenü erstellen mit Titelbild
-* Mit ESC zurück zum Titelmenü
 * Spielgrafiken skalieren
-* Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
 * Spielbalance verbessern (Lebenspunkte und Schaden anpassen)
 * Debug Anweisungen entfernen
 * Schwarzer Rand um Spieler zeichnen
-* Weißen Rand beim T-Rex entfernen
 * CollisionShapes verbessern
 * Sprites sollen in Laufrichtung schauen
 
