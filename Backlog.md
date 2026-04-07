@@ -1,8 +1,4 @@
 # Neu
-* Titelmenü erstellen mit Titelbild
-* Mit ESC zurück zum Titelmenü
-* Grafik vom T-Rex verbessern (weißen Rand vollständig entfernen)
-* Jeder Klasse einen class_name geben
 
 
 
