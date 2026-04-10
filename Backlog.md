@@ -3,6 +3,7 @@
 
 
 # Jetzt
+* Jeder Klasse einen class_name geben
 * Überflüssige Kommentare entfernen
 * Methoden-Dokumentation entfernen
 * Abhängigkeit zu constants.gd entfernen
