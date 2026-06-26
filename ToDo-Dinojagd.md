@@ -11,6 +11,11 @@
 
 
 ## ToDo
+* Scene für die Münze erstellen
+* Scene einblenden wenn der Dino stirbt
+* Spieler muss Münze aufsammeln können => Gold von Spieler erhöht sich
+
+
 
 
 
